@@ -17,7 +17,7 @@
 //   graphs        [{label, src}, ...] figures for the fold-out
 //   notes         free text from floats_config.csv
 
-const floatUpdated = "2026-12-02 11:15";
+const floatUpdated = "2026-12-03 15:33";
 
 const floatData = [
   {
@@ -34,7 +34,7 @@ const floatData = [
     "location": "69.065° N, 20.349° W",
     "deployment_date": "2025-05-27",
     "last_surface": "2026-12-01 00:54",
-    "days_since": 1.4,
+    "days_since": 2.6,
     "next_surface": "2026-12-05 23:54",
     "next_surface_source": "nke cycle period",
     "n_profiles": 114,
@@ -526,15 +526,15 @@ const floatData = [
     "region": "greenland",
     "status": "active",
     "status_note": "",
-    "latitude": 67.4562,
-    "longitude": -20.279,
-    "location": "67.456° N, 20.279° W",
+    "latitude": 67.4517,
+    "longitude": -20.2495,
+    "location": "67.452° N, 20.249° W",
     "deployment_date": "2025-02-10",
-    "last_surface": "2026-11-27 22:58",
-    "days_since": 4.5,
-    "next_surface": "2026-12-02 21:58",
+    "last_surface": "2026-12-02 22:08",
+    "days_since": 0.7,
+    "next_surface": "2026-12-07 21:08",
     "next_surface_source": "nke cycle period",
-    "n_profiles": 134,
+    "n_profiles": 135,
     "track": [
       [
         67.3361,
@@ -1079,6 +1079,10 @@ const floatData = [
       [
         67.4562,
         -20.279
+      ],
+      [
+        67.4517,
+        -20.2495
       ]
     ],
     "trajectory": "assets/plots/6990657/6990657_map.png",
@@ -1088,8 +1092,8 @@ const floatData = [
         "src": "assets/plots/6990657/6990657_sections.png"
       },
       {
-        "label": "Profile 134  (2026-11-27)",
-        "src": "assets/plots/6990657/6990657_profile_134_2026-11-27.png"
+        "label": "Profile 135  (2026-12-02)",
+        "src": "assets/plots/6990657/6990657_profile_135_2026-12-02.png"
       }
     ],
     "notes": "RBR CTD"
@@ -1108,7 +1112,7 @@ const floatData = [
     "location": "68.905° N, 22.458° W",
     "deployment_date": "2025-10-30",
     "last_surface": "2026-12-01 18:40",
-    "days_since": 0.7,
+    "days_since": 1.9,
     "next_surface": "2026-12-06 17:40",
     "next_surface_source": "nke cycle period",
     "n_profiles": 80,
@@ -1467,13 +1471,13 @@ const floatData = [
     "sensors": "core",
     "region": "greenland",
     "status": "under_ice",
-    "status_note": "no transmission for 92 days — presumed under sea ice; it will report again when it can surface",
+    "status_note": "no transmission for 93 days — presumed under sea ice; it will report again when it can surface",
     "latitude": 78.6913,
     "longitude": -11.2546,
     "location": "78.691° N, 11.255° W",
     "deployment_date": "2025-08-04",
     "last_surface": "2026-09-01 04:35",
-    "days_since": 92.3,
+    "days_since": 93.5,
     "next_surface": "",
     "next_surface_source": "",
     "n_profiles": 81,
@@ -1836,13 +1840,13 @@ const floatData = [
     "sensors": "core",
     "region": "greenland",
     "status": "under_ice",
-    "status_note": "no transmission for 30 days — presumed under sea ice; it will report again when it can surface",
+    "status_note": "no transmission for 31 days — presumed under sea ice; it will report again when it can surface",
     "latitude": 77.3145,
     "longitude": -71.1067,
     "location": "77.315° N, 71.107° W",
     "deployment_date": "2025-08-13",
     "last_surface": "2026-11-02 18:18",
-    "days_since": 29.7,
+    "days_since": 30.9,
     "next_surface": "",
     "next_surface_source": "",
     "n_profiles": 70,
@@ -2161,13 +2165,13 @@ const floatData = [
     "sensors": "core",
     "region": "greenland",
     "status": "under_ice",
-    "status_note": "no transmission for 51 days — presumed under sea ice; it will report again when it can surface",
+    "status_note": "no transmission for 52 days — presumed under sea ice; it will report again when it can surface",
     "latitude": 74.3247,
     "longitude": -20.307,
     "location": "74.325° N, 20.307° W",
     "deployment_date": "2025-08-17",
     "last_surface": "2026-10-12 07:24",
-    "days_since": 51.2,
+    "days_since": 52.3,
     "next_surface": "",
     "next_surface_source": "",
     "n_profiles": 43,
@@ -2384,7 +2388,7 @@ const floatData = [
     "location": "56.553° N, 19.653° E",
     "deployment_date": "2024-11-25",
     "last_surface": "2026-12-01 17:43",
-    "days_since": 0.7,
+    "days_since": 1.9,
     "next_surface": "2026-12-04 16:43",
     "next_surface_source": "nke cycle period",
     "n_profiles": 163,
@@ -3068,15 +3072,15 @@ const floatData = [
     "region": "denmark",
     "status": "active",
     "status_note": "",
-    "latitude": 55.2576,
-    "longitude": 17.1368,
-    "location": "55.258° N, 17.137° E",
+    "latitude": 55.2575,
+    "longitude": 17.1852,
+    "location": "55.258° N, 17.185° E",
     "deployment_date": "2026-10-24",
-    "last_surface": "2026-11-28 08:19",
-    "days_since": 4.1,
-    "next_surface": "2026-12-03 05:00",
+    "last_surface": "2026-12-03 05:55",
+    "days_since": 0.4,
+    "next_surface": "2026-12-08 04:00",
     "next_surface_source": "float-reported end of next cycle",
-    "n_profiles": 8,
+    "n_profiles": 9,
     "track": [
       [
         55.199,
@@ -3109,6 +3113,10 @@ const floatData = [
       [
         55.2576,
         17.1368
+      ],
+      [
+        55.2575,
+        17.1852
       ]
     ],
     "trajectory": "assets/plots/1902933/1902933_map.png",
@@ -3118,8 +3126,8 @@ const floatData = [
         "src": "assets/plots/1902933/1902933_sections.png"
       },
       {
-        "label": "Profile 008  (2026-11-28)",
-        "src": "assets/plots/1902933/1902933_profile_008_2026-11-28.png"
+        "label": "Profile 009  (2026-12-03)",
+        "src": "assets/plots/1902933/1902933_profile_009_2026-12-03.png"
       }
     ],
     "notes": "PFV2 python parser; Aanderaa optode SN4860 (SVU foil); Slupsk Furrow ~55.2N 16.7E; deployed 2026-10-24"
@@ -3132,13 +3140,13 @@ const floatData = [
     "sensors": "bgc",
     "region": "denmark",
     "status": "inactive",
-    "status_note": "no transmission for 514 days — no next surfacing predicted",
+    "status_note": "no transmission for 515 days — no next surfacing predicted",
     "latitude": 55.1358,
     "longitude": 14.5121,
     "location": "55.136° N, 14.512° E",
     "deployment_date": "2023-11-07",
     "last_surface": "2025-07-06 10:58",
-    "days_since": 514,
+    "days_since": 515.2,
     "next_surface": "",
     "next_surface_source": "",
     "n_profiles": 190,
@@ -4367,7 +4375,7 @@ const floatData = [
     "location": "55.201° N, 9.753° E",
     "deployment_date": "2026-06-23",
     "last_surface": "2026-11-23 04:37",
-    "days_since": 9.3,
+    "days_since": 10.5,
     "next_surface": "",
     "next_surface_source": "",
     "n_profiles": 33,
@@ -4532,7 +4540,7 @@ const floatData = [
     "location": "54.984° N, 10.229° E",
     "deployment_date": "2026-06-24",
     "last_surface": "2026-11-24 11:52",
-    "days_since": 8,
+    "days_since": 9.2,
     "next_surface": "",
     "next_surface_source": "",
     "n_profiles": 33,
